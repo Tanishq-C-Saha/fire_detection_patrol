@@ -1,0 +1,40 @@
+# ── Generated model files ─────────────────────────────────────────────────────
+# Keep notebooks and source; ignore large binaries
+
+*.onnx          # ONNX export from laptop_train.ipynb
+*.trt           # TensorRT engine compiled on JetBot (device-specific, ~6 MB)
+*.engine        # Alternative TRT engine extension
+*.pt            # PyTorch weights (yolov8n.pt, best.pt, last.pt — large)
+*.bin           # Generic binary weights
+
+# ── Dataset (downloaded from Roboflow, ~1 GB) ─────────────────────────────────
+fire-and-smoke-detection-*/
+datasets/
+
+# ── Training run outputs (YOLOv8 writes here automatically) ───────────────────
+runs/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ── Secrets / credentials ─────────────────────────────────────────────────────
+.env
+*.env
+roboflow.json   # in case Roboflow CLI saves API key here
+
+# ── Logs and temp ─────────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.swp
+*.swo
+
+# ── OS noise ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
